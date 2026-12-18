@@ -1,0 +1,7 @@
+{
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://github.com/burakkaralar/tr-canli-tv/releases/download/v1.7/TRCanliTV.apk",
+  "sha256": "1fc89307bd09f491e1531b985fb9dccbebfbade5c255b499bb44f696de4f91f8",
+  "notes": "Uygulama içi güncelleme eklendi: açılışta yeni sürüm denetlenir, üst bardaki Güncelle düğmesiyle elle denetlenebilir. Kaynakları Güncelle artık GitHub'daki uzaktan kanal listesini de (channels_extra.json) alır."
+}
