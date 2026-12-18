@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://github.com/burakkaralar/tr-canli-tv/releases/download/v1.7/TRCanliTV.apk",
-  "sha256": "1fc89307bd09f491e1531b985fb9dccbebfbade5c255b499bb44f696de4f91f8",
-  "notes": "Uygulama içi güncelleme eklendi: açılışta yeni sürüm denetlenir, üst bardaki Güncelle düğmesiyle elle denetlenebilir. Kaynakları Güncelle artık GitHub'daki uzaktan kanal listesini de (channels_extra.json) alır."
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://github.com/burakkaralar/tr-canli-tv/releases/download/v1.8/TRCanliTV.apk",
+  "sha256": "9e7d3955a7adf485d7c4407273422373bca0b504240f88c4b9dd5581fc23fbda",
+  "notes": "Açılmayan yayınlar için otomatik tespit eklendi: bir HLS kaynağı 8 saniye içinde görüntü vermezse, hata verirse veya yayın kesilirse uygulama önce diğer HLS alternatiflerini, sonra YouTube kaynağını otomatik açar. Tüm kaynaklar denenirse 'Yayın açılamadı' gösterilir. Yanıt vermeyen sunucular artık daha kısa sürede zaman aşımına uğrar."
 }
