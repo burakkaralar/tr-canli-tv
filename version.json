@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "apkUrl": "https://github.com/burakkaralar/tr-canli-tv/releases/download/v1.9/TRCanliTV.apk",
-  "sha256": "337cb084d72979c3c732c0e9daa373c33adf2d1f6b9da3b2dca7767a17f7c54f",
-  "notes": "Tam ekranda kumandayla kanal değiştirme eklendi: aşağı/Kanal+ sonraki, yukarı/Kanal- önceki kanala geçer; sağ tuş sonraki alternatif kaynağı açar, sol tuş veya Geri tam ekrandan çıkar. Kanal değişince 3 saniyelik bilgi bandı kanal numarasını, adını, favori yıldızını ve aktif kaynağı gösterir. Uygulama son izlenen kanalla açılır. Sol panelde yatay kaydırılabilir kategori sekmeleri var: Tümü, Favoriler, Ulusal, Haber, Spor, Belgesel, Çocuk, Müzik."
+  "versionCode": 11,
+  "versionName": "1.10",
+  "apkUrl": "https://github.com/burakkaralar/tr-canli-tv/releases/download/v1.10/TRCanliTV.apk",
+  "sha256": "de11823f4d6400a0fa121d6b3d033fd9930e4467ac4f9c6a3f86f647ec9dff42",
+  "notes": "Yeni 'Eğlence' kategorisi eklendi: Kemal Sunal ve Şener Şen filmleri, Güldür Güldür Show, Tolgshow, Yeşilçam filmleri ve Kurtlar Vadisi, Avrupa Yakası, Leyla ile Mecnun, Seksenler, Çukur gibi 7/24 dizi/film/komedi canlı yayınları bu sekmede toplandı. Mevcut listedeki 7 eğlence yayını Eğlence kategorisine taşındı, canlı ve gömülü oynatmaya açık olduğu doğrulanan 28 yeni 7/24 YouTube yayını eklendi (toplam 221 kanal). Çocuklar Duymasın artık Çocuk değil Eğlence kategorisinde."
 }
