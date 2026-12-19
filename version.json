@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apkUrl": "https://github.com/burakkaralar/tr-canli-tv/releases/download/v1.8/TRCanliTV.apk",
-  "sha256": "9e7d3955a7adf485d7c4407273422373bca0b504240f88c4b9dd5581fc23fbda",
-  "notes": "Açılmayan yayınlar için otomatik tespit eklendi: bir HLS kaynağı 8 saniye içinde görüntü vermezse, hata verirse veya yayın kesilirse uygulama önce diğer HLS alternatiflerini, sonra YouTube kaynağını otomatik açar. Tüm kaynaklar denenirse 'Yayın açılamadı' gösterilir. Yanıt vermeyen sunucular artık daha kısa sürede zaman aşımına uğrar."
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/burakkaralar/tr-canli-tv/releases/download/v1.9/TRCanliTV.apk",
+  "sha256": "337cb084d72979c3c732c0e9daa373c33adf2d1f6b9da3b2dca7767a17f7c54f",
+  "notes": "Tam ekranda kumandayla kanal değiştirme eklendi: aşağı/Kanal+ sonraki, yukarı/Kanal- önceki kanala geçer; sağ tuş sonraki alternatif kaynağı açar, sol tuş veya Geri tam ekrandan çıkar. Kanal değişince 3 saniyelik bilgi bandı kanal numarasını, adını, favori yıldızını ve aktif kaynağı gösterir. Uygulama son izlenen kanalla açılır. Sol panelde yatay kaydırılabilir kategori sekmeleri var: Tümü, Favoriler, Ulusal, Haber, Spor, Belgesel, Çocuk, Müzik."
 }
