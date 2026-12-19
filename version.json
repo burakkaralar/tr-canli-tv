@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.10",
-  "apkUrl": "https://github.com/burakkaralar/tr-canli-tv/releases/download/v1.10/TRCanliTV.apk",
-  "sha256": "de11823f4d6400a0fa121d6b3d033fd9930e4467ac4f9c6a3f86f647ec9dff42",
-  "notes": "Yeni 'Eğlence' kategorisi eklendi: Kemal Sunal ve Şener Şen filmleri, Güldür Güldür Show, Tolgshow, Yeşilçam filmleri ve Kurtlar Vadisi, Avrupa Yakası, Leyla ile Mecnun, Seksenler, Çukur gibi 7/24 dizi/film/komedi canlı yayınları bu sekmede toplandı. Mevcut listedeki 7 eğlence yayını Eğlence kategorisine taşındı, canlı ve gömülü oynatmaya açık olduğu doğrulanan 28 yeni 7/24 YouTube yayını eklendi (toplam 221 kanal). Çocuklar Duymasın artık Çocuk değil Eğlence kategorisinde."
+  "versionCode": 12,
+  "versionName": "1.11",
+  "apkUrl": "https://github.com/burakkaralar/tr-canli-tv/releases/download/v1.11/TRCanliTV.apk",
+  "sha256": "705197593dcef51d087ad2933bb346eb014bb66e9f0e40ae4119b3525a9e49df",
+  "notes": "Diziler Eğlence kategorisinden ayrılıp yeni 'Dizi' sekmesine alındı. Sekme sırası: Tümü, Favoriler, Ulusal, Haber, Spor, Dizi, Eğlence, Belgesel, Çocuk, Müzik. Dizi sekmesinde Çocuklar Duymasın, Kurtlar Vadisi, Avrupa Yakası, Leyla ile Mecnun gibi 25 dizi yayını; Eğlence sekmesinde Güldür Güldür Show, Tolgshow, Kemal Sunal, Şener Şen ve Yeşilçam filmleri gibi 10 komedi/film yayını bulunuyor."
 }
