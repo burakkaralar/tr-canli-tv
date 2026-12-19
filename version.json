@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.11",
-  "apkUrl": "https://github.com/burakkaralar/tr-canli-tv/releases/download/v1.11/TRCanliTV.apk",
-  "sha256": "705197593dcef51d087ad2933bb346eb014bb66e9f0e40ae4119b3525a9e49df",
-  "notes": "Diziler Eğlence kategorisinden ayrılıp yeni 'Dizi' sekmesine alındı. Sekme sırası: Tümü, Favoriler, Ulusal, Haber, Spor, Dizi, Eğlence, Belgesel, Çocuk, Müzik. Dizi sekmesinde Çocuklar Duymasın, Kurtlar Vadisi, Avrupa Yakası, Leyla ile Mecnun gibi 25 dizi yayını; Eğlence sekmesinde Güldür Güldür Show, Tolgshow, Kemal Sunal, Şener Şen ve Yeşilçam filmleri gibi 10 komedi/film yayını bulunuyor."
+  "versionCode": 13,
+  "versionName": "1.12",
+  "apkUrl": "https://github.com/burakkaralar/tr-canli-tv/releases/download/v1.12/TRCanliTV.apk",
+  "sha256": "3bb5aac0f99a61318910bbf8cc96f252e86630ba009241eeec08298e8a699d3b",
+  "notes": "Performans güncellemesi: sekmeler arasında geçiş yaparken yaşanan takılma giderildi. Kategori listeleri ve arama adları önceden hazırlanıyor. Kumandayla sekmeler arasında hızlıca gezinirken liste her ara sekmede yeniden çizilmiyor; 120 ms beklenip yalnızca durulan sekmenin listesi gösteriliyor. OK tuşuna basıldığında veya aşağı tuşuyla listeye inildiğinde seçili sekme anında uygulanıyor. Liste animasyonları kapatıldı ve sekme başlıkları yalnızca gerektiğinde güncelleniyor."
 }
