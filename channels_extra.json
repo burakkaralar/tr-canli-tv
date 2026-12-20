@@ -3586,22 +3586,6 @@
     "category": "spor"
   },
   {
-    "nanoid": "ytlive-UCVN9dPsrAYBcljvcD_tlyiw",
-    "name": "Serbest Sekiz",
-    "sources": {
-      "streams": [],
-      "youtube": [
-        "https://www.youtube.com/channel/UCVN9dPsrAYBcljvcD_tlyiw/live"
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false,
-    "category": "spor"
-  },
-  {
     "nanoid": "ytlive-UCeCRRixprpBjNmzRWgLBiUA",
     "name": "VOLE",
     "sources": {

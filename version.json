@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "1.15",
-  "apkUrl": "https://github.com/burakkaralar/tr-canli-tv/releases/download/v1.15/TRCanliTV.apk",
-  "sha256": "e093c61a4300cbd019bf66c104b7ca0042fe919b985a0a00b57848ca0a6703d0",
-  "notes": "Spor yorum kanalları YouTube abone sayılarına göre yeniden düzenlendi. Büyük kanallar eklendi: VOLE, Socrates Dergi, Beyaz Futbol, Mackolik, SkySpor ve Play Spor. Abone sayısı düşük olan 6 kanal listeden çıkarıldı: Kolektif Spor, E-Tribün, Gıybetspor, Göktürk Kısa, Siyah Futbol ve Berkcan Öğüşlü. Spor yorum kanalları kalıcı kanal adresiyle açılır; kanal o anda canlı yayında değilse yayın açılmaz. Spor sekmesinde 25, toplamda 238 kanal var."
+  "versionCode": 17,
+  "versionName": "1.16",
+  "apkUrl": "https://github.com/burakkaralar/tr-canli-tv/releases/download/v1.16/TRCanliTV.apk",
+  "sha256": "6854f6ae976ef0a58d71c3a317953aca0f3209f2ec175e13e06b367da3de0c97",
+  "notes": "İsteğiniz üzerine Serbest Sekiz kanalı listeden silindi. Siyah Futbol, Göktürk Kısa, Gıybetspor ve Berkcan Öğüşlü kanallarının listede olmadığı da kontrol edildi. Spor sekmesinde 24, toplamda 237 kanal var."
 }
