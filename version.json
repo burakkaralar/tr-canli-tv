@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.18",
-  "apkUrl": "https://github.com/burakkaralar/tr-canli-tv/releases/download/v1.18/TRCanliTV.apk",
-  "sha256": "ffdf3fa22874c2aaf5ef5481baf44141b405a97b599de3af58ba33c31be47c2b",
-  "notes": "Her açılışta kaynaklar arka planda otomatik ve sessiz olarak güncellenir; açılış bekletilmez, izlenen kanal kesilmez, seçili sekme ve odak korunur. Kalıcı YouTube canlı yayını olan spor yorum kanalları o anda yayındaysa satırlarında kırmızı ● CANLI etiketi gösterilir. YouTube spor yorum kanalı açıldığında her seferinde taze kontrol yapılır ve bitmiş/kaydedilmiş eski yayın değil, o an aktif olan canlı yayın açılır; başlamamış (yaklaşan) yayınlar canlı sayılmaz."
+  "versionCode": 20,
+  "versionName": "1.19",
+  "apkUrl": "https://github.com/burakkaralar/tr-canli-tv/releases/download/v1.19/TRCanliTV.apk",
+  "sha256": "358f8c5b1b1fe5e1724f0c9ccf20c8d104f80529186b62f530d5c35bb7461c02",
+  "notes": "YouTube kaynaklı kanallarda YouTube rozeti artık kalkmaz; kanal o an canlı yayındaysa hemen yanına ayrı kırmızı ● Canlı rozeti gelir. Canlı yayın kontrolü yalnızca spor kanallarıyla sınırlı değildir; YouTube kaynağı olan 94 kanalın tamamı arka planda kontrol edilir. Sabit video kimlikli YouTube kanallarında kayıtlı video bitmişse, bitmiş eski kayıt yerine kanalın o an aktif olan canlı yayını açılır."
 }
