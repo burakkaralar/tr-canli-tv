@@ -2,6 +2,6 @@
   "versionCode": 19,
   "versionName": "1.18",
   "apkUrl": "https://github.com/burakkaralar/tr-canli-tv/releases/download/v1.18/TRCanliTV.apk",
-  "sha256": "4b94035b5f288f3d7480fa742e0278e75df14341f1c0300e92ce32bf01be7d0c",
-  "notes": "Her açılışta kaynaklar arka planda otomatik ve sessiz olarak güncellenir; açılış bekletilmez, izlenen kanal kesilmez, seçili sekme ve odak korunur. Kalıcı YouTube canlı yayını olan spor yorum kanalları o anda yayındaysa satırlarında kırmızı ● CANLI etiketi gösterilir ve kanal daha hızlı açılır."
+  "sha256": "ffdf3fa22874c2aaf5ef5481baf44141b405a97b599de3af58ba33c31be47c2b",
+  "notes": "Her açılışta kaynaklar arka planda otomatik ve sessiz olarak güncellenir; açılış bekletilmez, izlenen kanal kesilmez, seçili sekme ve odak korunur. Kalıcı YouTube canlı yayını olan spor yorum kanalları o anda yayındaysa satırlarında kırmızı ● CANLI etiketi gösterilir. YouTube spor yorum kanalı açıldığında her seferinde taze kontrol yapılır ve bitmiş/kaydedilmiş eski yayın değil, o an aktif olan canlı yayın açılır; başlamamış (yaklaşan) yayınlar canlı sayılmaz."
 }
