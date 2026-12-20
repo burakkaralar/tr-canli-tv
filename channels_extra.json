@@ -3440,5 +3440,277 @@
     "country": "tr",
     "isGeoBlocked": false,
     "category": "dizi"
+  },
+  {
+    "nanoid": "ytlive-UCHowoDxzhyCPQBzhOpeP4-w",
+    "name": "NOW Spor",
+    "sources": {
+      "streams": [],
+      "youtube": [
+        "https://www.youtube.com/channel/UCHowoDxzhyCPQBzhOpeP4-w/live"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false,
+    "category": "spor"
+  },
+  {
+    "nanoid": "ytlive-UCmEgRY1A2263UXrQhjDuU0Q",
+    "name": "Sports Digitale",
+    "sources": {
+      "streams": [],
+      "youtube": [
+        "https://www.youtube.com/channel/UCmEgRY1A2263UXrQhjDuU0Q/live"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false,
+    "category": "spor"
+  },
+  {
+    "nanoid": "ytlive-UCHjbBVD4yRI7vU-S9Pwpnkw",
+    "name": "Kontraspor",
+    "sources": {
+      "streams": [],
+      "youtube": [
+        "https://www.youtube.com/channel/UCHjbBVD4yRI7vU-S9Pwpnkw/live"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false,
+    "category": "spor"
+  },
+  {
+    "nanoid": "ytlive-UCVWwZOY5XngMpjL0gi5IeUw",
+    "name": "sporON",
+    "sources": {
+      "streams": [],
+      "youtube": [
+        "https://www.youtube.com/channel/UCVWwZOY5XngMpjL0gi5IeUw/live"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false,
+    "category": "spor"
+  },
+  {
+    "nanoid": "ytlive-UC4zFh-UMghh8zzTiZMOYVRQ",
+    "name": "NEO Spor",
+    "sources": {
+      "streams": [],
+      "youtube": [
+        "https://www.youtube.com/channel/UC4zFh-UMghh8zzTiZMOYVRQ/live"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false,
+    "category": "spor"
+  },
+  {
+    "nanoid": "ytlive-UCzzylIZKbeIDhohxAaQFy1Q",
+    "name": "Tivibu Spor",
+    "sources": {
+      "streams": [],
+      "youtube": [
+        "https://www.youtube.com/channel/UCzzylIZKbeIDhohxAaQFy1Q/live"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false,
+    "category": "spor"
+  },
+  {
+    "nanoid": "ytlive-UCrDBfmHBBftwDVx05HDXhiQ",
+    "name": "Libero TV",
+    "sources": {
+      "streams": [],
+      "youtube": [
+        "https://www.youtube.com/channel/UCrDBfmHBBftwDVx05HDXhiQ/live"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false,
+    "category": "spor"
+  },
+  {
+    "nanoid": "ytlive-UC-_pM982OEbezyJpPxu79pg",
+    "name": "BTV",
+    "sources": {
+      "streams": [],
+      "youtube": [
+        "https://www.youtube.com/channel/UC-_pM982OEbezyJpPxu79pg/live"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false,
+    "category": "spor"
+  },
+  {
+    "nanoid": "ytlive-UCHoTFgiaoBocYYQ4cnC2aIw",
+    "name": "Ertem Şener",
+    "sources": {
+      "streams": [],
+      "youtube": [
+        "https://www.youtube.com/channel/UCHoTFgiaoBocYYQ4cnC2aIw/live"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false,
+    "category": "spor"
+  },
+  {
+    "nanoid": "ytlive-UCQYPWxOCsligWKDsrwZrF9g",
+    "name": "Serhat Akın",
+    "sources": {
+      "streams": [],
+      "youtube": [
+        "https://www.youtube.com/channel/UCQYPWxOCsligWKDsrwZrF9g/live"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false,
+    "category": "spor"
+  },
+  {
+    "nanoid": "ytlive-UCVN9dPsrAYBcljvcD_tlyiw",
+    "name": "Serbest Sekiz",
+    "sources": {
+      "streams": [],
+      "youtube": [
+        "https://www.youtube.com/channel/UCVN9dPsrAYBcljvcD_tlyiw/live"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false,
+    "category": "spor"
+  },
+  {
+    "nanoid": "ytlive-UCwfJ9M1mnSiMDPM0AWKq2lA",
+    "name": "Kolektif Spor",
+    "sources": {
+      "streams": [],
+      "youtube": [
+        "https://www.youtube.com/channel/UCwfJ9M1mnSiMDPM0AWKq2lA/live"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false,
+    "category": "spor"
+  },
+  {
+    "nanoid": "ytlive-UCPpaJPlCX014By4xg_b3V2A",
+    "name": "E-Tribün",
+    "sources": {
+      "streams": [],
+      "youtube": [
+        "https://www.youtube.com/channel/UCPpaJPlCX014By4xg_b3V2A/live"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false,
+    "category": "spor"
+  },
+  {
+    "nanoid": "ytlive-UC2tbqpKn-xj2WD3ChZuX-6g",
+    "name": "Gıybetspor",
+    "sources": {
+      "streams": [],
+      "youtube": [
+        "https://www.youtube.com/channel/UC2tbqpKn-xj2WD3ChZuX-6g/live"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false,
+    "category": "spor"
+  },
+  {
+    "nanoid": "ytlive-UCSq8xDdD01KikeYMJF8Y9jg",
+    "name": "Göktürk Kısa",
+    "sources": {
+      "streams": [],
+      "youtube": [
+        "https://www.youtube.com/channel/UCSq8xDdD01KikeYMJF8Y9jg/live"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false,
+    "category": "spor"
+  },
+  {
+    "nanoid": "ytlive-UC4_tnerNq8ivxbPtLjOAexw",
+    "name": "Siyah Futbol",
+    "sources": {
+      "streams": [],
+      "youtube": [
+        "https://www.youtube.com/channel/UC4_tnerNq8ivxbPtLjOAexw/live"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false,
+    "category": "spor"
+  },
+  {
+    "nanoid": "ytlive-UCi_vAsL03nyGgB8f5OpS0Mg",
+    "name": "Berkcan Öğüşlü",
+    "sources": {
+      "streams": [],
+      "youtube": [
+        "https://www.youtube.com/channel/UCi_vAsL03nyGgB8f5OpS0Mg/live"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false,
+    "category": "spor"
   }
 ]

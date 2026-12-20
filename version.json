@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.13",
-  "apkUrl": "https://github.com/burakkaralar/tr-canli-tv/releases/download/v1.13/TRCanliTV.apk",
-  "sha256": "415fb533dc2dacc215501bef4099d62d42aaf72f30b23bff431fd8b83b210e8d",
-  "notes": "Yeşilçam ve klasik Türk filmi yayınları Eğlence kategorisinden ayrılıp yeni 'Yeşilçam' sekmesine alındı. Sekme sırası: Tümü, Favoriler, Ulusal, Haber, Spor, Dizi, Yeşilçam, Eğlence, Belgesel, Çocuk, Müzik. Yeşilçam sekmesinde Kemal Sunal ve Şener Şen filmleri, Arzu Film Yeşilçam, Yeşilçam Filmleri, Yeşilçam Maratonu, Türk Filmleri TV ve Topkapı Türk Filmleri yayınları bulunuyor. Eğlence sekmesinde Güldür Güldür Show ve Tolgshow kaldı."
+  "versionCode": 15,
+  "versionName": "1.14",
+  "apkUrl": "https://github.com/burakkaralar/tr-canli-tv/releases/download/v1.14/TRCanliTV.apk",
+  "sha256": "51f7f0028f1264430d416fff6d0ad691e45f87a1566817091427509a31e42fab",
+  "notes": "Spor sekmesine 17 YouTube spor yorum kanalı eklendi: NOW Spor, Sports Digitale, Kontraspor, sporON, NEO Spor, Tivibu Spor, Libero TV, BTV, Ertem Şener, Serhat Akın, Serbest Sekiz, Kolektif Spor, E-Tribün, Gıybetspor, Göktürk Kısa, Siyah Futbol ve Berkcan Öğüşlü. Bu kanallar kalıcı kanal adresiyle kayıtlı; uygulama her açılışta kanalın o anki canlı yayınını bulup uygulama içinde oynatıyor. Kanal o anda canlı yayında değilse bilgi verilir ve varsa diğer kaynağa geçilir. Spor sekmesinde artık 25, toplamda 238 kanal var."
 }
