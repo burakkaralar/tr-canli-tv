@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.14",
-  "apkUrl": "https://github.com/burakkaralar/tr-canli-tv/releases/download/v1.14/TRCanliTV.apk",
-  "sha256": "51f7f0028f1264430d416fff6d0ad691e45f87a1566817091427509a31e42fab",
-  "notes": "Spor sekmesine 17 YouTube spor yorum kanalı eklendi: NOW Spor, Sports Digitale, Kontraspor, sporON, NEO Spor, Tivibu Spor, Libero TV, BTV, Ertem Şener, Serhat Akın, Serbest Sekiz, Kolektif Spor, E-Tribün, Gıybetspor, Göktürk Kısa, Siyah Futbol ve Berkcan Öğüşlü. Bu kanallar kalıcı kanal adresiyle kayıtlı; uygulama her açılışta kanalın o anki canlı yayınını bulup uygulama içinde oynatıyor. Kanal o anda canlı yayında değilse bilgi verilir ve varsa diğer kaynağa geçilir. Spor sekmesinde artık 25, toplamda 238 kanal var."
+  "versionCode": 16,
+  "versionName": "1.15",
+  "apkUrl": "https://github.com/burakkaralar/tr-canli-tv/releases/download/v1.15/TRCanliTV.apk",
+  "sha256": "503b0c934a6586fea8b644ae21599ff9fbf532e2b2b9b2ac4eb3a3fd58c4e9cb",
+  "notes": "Spor yorum kanalları YouTube abone sayılarına göre yeniden düzenlendi. Büyük kanallar eklendi: VOLE, Socrates Dergi, Beyaz Futbol, Mackolik, SkySpor ve Play Spor. Abone sayısı düşük olan 7 kanal listeden çıkarıldı: Libero TV, Kolektif Spor, E-Tribün, Gıybetspor, Göktürk Kısa, Siyah Futbol ve Berkcan Öğüşlü. Spor yorum kanalları kalıcı kanal adresiyle açılır; kanal o anda canlı yayında değilse yayın açılmaz. Spor sekmesinde 24, toplamda 237 kanal var."
 }

@@ -3538,22 +3538,6 @@
     "category": "spor"
   },
   {
-    "nanoid": "ytlive-UCrDBfmHBBftwDVx05HDXhiQ",
-    "name": "Libero TV",
-    "sources": {
-      "streams": [],
-      "youtube": [
-        "https://www.youtube.com/channel/UCrDBfmHBBftwDVx05HDXhiQ/live"
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false,
-    "category": "spor"
-  },
-  {
     "nanoid": "ytlive-UC-_pM982OEbezyJpPxu79pg",
     "name": "BTV",
     "sources": {
@@ -3618,12 +3602,12 @@
     "category": "spor"
   },
   {
-    "nanoid": "ytlive-UCwfJ9M1mnSiMDPM0AWKq2lA",
-    "name": "Kolektif Spor",
+    "nanoid": "ytlive-UCeCRRixprpBjNmzRWgLBiUA",
+    "name": "VOLE",
     "sources": {
       "streams": [],
       "youtube": [
-        "https://www.youtube.com/channel/UCwfJ9M1mnSiMDPM0AWKq2lA/live"
+        "https://www.youtube.com/channel/UCeCRRixprpBjNmzRWgLBiUA/live"
       ]
     },
     "languages": [
@@ -3634,12 +3618,12 @@
     "category": "spor"
   },
   {
-    "nanoid": "ytlive-UCPpaJPlCX014By4xg_b3V2A",
-    "name": "E-Tribün",
+    "nanoid": "ytlive-UCvgwLFmnppZoPVBQJwPaNsA",
+    "name": "Socrates Dergi",
     "sources": {
       "streams": [],
       "youtube": [
-        "https://www.youtube.com/channel/UCPpaJPlCX014By4xg_b3V2A/live"
+        "https://www.youtube.com/channel/UCvgwLFmnppZoPVBQJwPaNsA/live"
       ]
     },
     "languages": [
@@ -3650,12 +3634,12 @@
     "category": "spor"
   },
   {
-    "nanoid": "ytlive-UC2tbqpKn-xj2WD3ChZuX-6g",
-    "name": "Gıybetspor",
+    "nanoid": "ytlive-UCIu9zJq00ev2xj37kvyHtZQ",
+    "name": "Beyaz Futbol",
     "sources": {
       "streams": [],
       "youtube": [
-        "https://www.youtube.com/channel/UC2tbqpKn-xj2WD3ChZuX-6g/live"
+        "https://www.youtube.com/channel/UCIu9zJq00ev2xj37kvyHtZQ/live"
       ]
     },
     "languages": [
@@ -3666,12 +3650,12 @@
     "category": "spor"
   },
   {
-    "nanoid": "ytlive-UCSq8xDdD01KikeYMJF8Y9jg",
-    "name": "Göktürk Kısa",
+    "nanoid": "ytlive-UC-fnKq0uZNonkbLI5p_gjnw",
+    "name": "Mackolik",
     "sources": {
       "streams": [],
       "youtube": [
-        "https://www.youtube.com/channel/UCSq8xDdD01KikeYMJF8Y9jg/live"
+        "https://www.youtube.com/channel/UC-fnKq0uZNonkbLI5p_gjnw/live"
       ]
     },
     "languages": [
@@ -3682,12 +3666,12 @@
     "category": "spor"
   },
   {
-    "nanoid": "ytlive-UC4_tnerNq8ivxbPtLjOAexw",
-    "name": "Siyah Futbol",
+    "nanoid": "ytlive-UCEwn14riGehA3FFTu7e-Azg",
+    "name": "SkySpor",
     "sources": {
       "streams": [],
       "youtube": [
-        "https://www.youtube.com/channel/UC4_tnerNq8ivxbPtLjOAexw/live"
+        "https://www.youtube.com/channel/UCEwn14riGehA3FFTu7e-Azg/live"
       ]
     },
     "languages": [
@@ -3698,12 +3682,12 @@
     "category": "spor"
   },
   {
-    "nanoid": "ytlive-UCi_vAsL03nyGgB8f5OpS0Mg",
-    "name": "Berkcan Öğüşlü",
+    "nanoid": "ytlive-UCodApSLUhI5oYLoqiy4zqTQ",
+    "name": "Play Spor",
     "sources": {
       "streams": [],
       "youtube": [
-        "https://www.youtube.com/channel/UCi_vAsL03nyGgB8f5OpS0Mg/live"
+        "https://www.youtube.com/channel/UCodApSLUhI5oYLoqiy4zqTQ/live"
       ]
     },
     "languages": [
