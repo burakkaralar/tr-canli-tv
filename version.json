@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "1.16",
-  "apkUrl": "https://github.com/burakkaralar/tr-canli-tv/releases/download/v1.16/TRCanliTV.apk",
-  "sha256": "6854f6ae976ef0a58d71c3a317953aca0f3209f2ec175e13e06b367da3de0c97",
-  "notes": "İsteğiniz üzerine Serbest Sekiz kanalı listeden silindi. Siyah Futbol, Göktürk Kısa, Gıybetspor ve Berkcan Öğüşlü kanallarının listede olmadığı da kontrol edildi. Spor sekmesinde 24, toplamda 237 kanal var."
+  "versionCode": 18,
+  "versionName": "1.17",
+  "apkUrl": "https://github.com/burakkaralar/tr-canli-tv/releases/download/v1.17/TRCanliTV.apk",
+  "sha256": "9aaa99dde3c940c4d975e0ecc1975d8824272071190f2662285350c4602fd4f4",
+  "notes": "Kaldığın yerden devam etme özelliği kaldırıldı. Uygulama her açılışta ve kategori sekmeleri arasında her geçişte listenin 1. sırasından başlar; sekmeden veya aramadan aşağı inince odak 1. kanala gelir."
 }
