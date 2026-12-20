@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "1.17",
-  "apkUrl": "https://github.com/burakkaralar/tr-canli-tv/releases/download/v1.17/TRCanliTV.apk",
-  "sha256": "9aaa99dde3c940c4d975e0ecc1975d8824272071190f2662285350c4602fd4f4",
-  "notes": "Kaldığın yerden devam etme özelliği kaldırıldı. Uygulama her açılışta ve kategori sekmeleri arasında her geçişte listenin 1. sırasından başlar; sekmeden veya aramadan aşağı inince odak 1. kanala gelir."
+  "versionCode": 19,
+  "versionName": "1.18",
+  "apkUrl": "https://github.com/burakkaralar/tr-canli-tv/releases/download/v1.18/TRCanliTV.apk",
+  "sha256": "4b94035b5f288f3d7480fa742e0278e75df14341f1c0300e92ce32bf01be7d0c",
+  "notes": "Her açılışta kaynaklar arka planda otomatik ve sessiz olarak güncellenir; açılış bekletilmez, izlenen kanal kesilmez, seçili sekme ve odak korunur. Kalıcı YouTube canlı yayını olan spor yorum kanalları o anda yayındaysa satırlarında kırmızı ● CANLI etiketi gösterilir ve kanal daha hızlı açılır."
 }
